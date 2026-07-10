@@ -4,7 +4,7 @@
 
 Más de 20 años construyendo software y formando equipos que lo construyen. Arquitectura, liderazgo técnico e **IA aplicada**: visión artificial, NLP, voz a texto en tiempo real, LLMs locales, RAG y fine-tuning — con predilección por los sistemas que corren **donde están los datos**, sin depender de la nube.
 
-Creé y lideré un Lab Digital de punta a punta: equipos multidisciplinarios, arquitecturas escalables y automatización de procesos con IA. También doy cátedra de Inteligencia Artificial, porque entender lo que pasa por debajo todavía importa.
+Creé y lideré un Lab Digital de punta a punta: equipos multidisciplinarios, arquitecturas escalables y automatización de procesos con IA. Años atrás di cátedra universitaria de Inteligencia Artificial, mucho antes de que estuviera de moda.
 
 ---
 
@@ -15,7 +15,7 @@ Creé y lideré un Lab Digital de punta a punta: equipos multidisciplinarios, ar
 - **NLP y análisis de datos** — análisis de sentimientos sobre grabaciones telefónicas, chatbots de monitoreo sobre más de 1.500 líneas, extracción de datos vía REST, SOAP, microservicios y web scraping.
 - **Automatización de procesos** — reemplazo de procesos manuales con KNIME, Java y Python: más eficiencia, menos errores.
 - **Seguridad** — pruebas de estrés y de vulnerabilidades, políticas de seguridad para aplicativos, auditoría ISO/IEC 27001.
-- **Investigación y docencia** — cátedra de Inteligencia Artificial y de programación a nivel universitario.
+- **Investigación y docencia** — dicté cátedra universitaria de Inteligencia Artificial y de programación en los primeros años de mi carrera.
 
 ---
 
@@ -56,7 +56,7 @@ Ingeniero de Sistemas — Universidad de los Llanos · Scrum Master · Auditor I
 
 ### About
 
-Software architect and AI engineer with 20+ years building systems and the teams that build them. I work across architecture, technical leadership and applied AI — computer vision, NLP, real-time speech-to-text, on-premise LLMs, RAG and fine-tuning — with a bias for systems that run where the data lives, off the cloud. I created and led a Digital Lab end to end, and I teach university-level AI. The repositories here are the other half of the craft: embedded projects where software leaves the screen and touches the physical world.
+Software architect and AI engineer with 20+ years building systems and the teams that build them. I work across architecture, technical leadership and applied AI — computer vision, NLP, real-time speech-to-text, on-premise LLMs, RAG and fine-tuning — with a bias for systems that run where the data lives, off the cloud. I created and led a Digital Lab end to end, and early in my career I taught university-level AI. The repositories here are the other half of the craft: embedded projects where software leaves the screen and touches the physical world.
 
 ---
 
