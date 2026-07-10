@@ -60,4 +60,6 @@ Software architect and AI engineer with 20+ years building systems and the teams
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/wilmarcm)
+### Dónde encontrarme
+
+[**LinkedIn**](https://www.linkedin.com/in/wilmarcm) · [**EpicFilm.co**](https://epicfilm.co/) · [**YouTube**](https://www.youtube.com/@EpicFilm) · [**Instagram**](https://www.instagram.com/epicfilm.co/) · [**TikTok**](https://www.tiktok.com/@epicfilm.co) · [**Facebook**](https://www.facebook.com/epicfilmcol)
