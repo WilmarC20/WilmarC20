@@ -1,14 +1,27 @@
-### Wilmar Caicedo Martinez
+### Wilmar Caicedo Martínez
 
 **Arquitecto de Software & Ingeniero de IA** · Bogotá, Colombia
 
-IA que corre donde están los datos. Diseño y construyo sistemas de **voz a texto en tiempo real**, **LLMs locales**, **RAG** y **visión artificial** — optimizados para hardware limitado y sin depender de la nube, para dominios donde la información no puede salir de casa: **HealthTech, compliance e IoT**.
+Más de 20 años construyendo software y formando equipos que lo construyen. Arquitectura, liderazgo técnico e **IA aplicada**: visión artificial, NLP, voz a texto en tiempo real, LLMs locales, RAG y fine-tuning — con predilección por los sistemas que corren **donde están los datos**, sin depender de la nube.
 
-Lo que publico acá es la otra mitad del oficio: los proyectos donde el software se sale de la pantalla y toca el mundo.
+Creé y lideré un Lab Digital de punta a punta: equipos multidisciplinarios, arquitecturas escalables y automatización de procesos con IA. También doy cátedra de Inteligencia Artificial, porque entender lo que pasa por debajo todavía importa.
 
 ---
 
-### Proyectos
+### En qué he trabajado
+
+- **Arquitectura y liderazgo técnico** — estándares, patrones, migración de tecnologías obsoletas y formación de equipos en proyectos multidisciplinarios de gran porte.
+- **Visión artificial** — reconocimiento facial para control de acceso físico, diseñado de punta a punta: hardware y software. Detección de objetos, lectura de placas y análisis de video en tiempo real.
+- **NLP y análisis de datos** — análisis de sentimientos sobre grabaciones telefónicas, chatbots de monitoreo sobre más de 1.500 líneas, extracción de datos vía REST, SOAP, microservicios y web scraping.
+- **Automatización de procesos** — reemplazo de procesos manuales con KNIME, Java y Python: más eficiencia, menos errores.
+- **Seguridad** — pruebas de estrés y de vulnerabilidades, políticas de seguridad para aplicativos, auditoría ISO/IEC 27001.
+- **Investigación y docencia** — cátedra de Inteligencia Artificial y de programación a nivel universitario.
+
+---
+
+### Proyectos abiertos
+
+Acá publico la otra mitad del oficio: donde el software se sale de la pantalla y toca el mundo.
 
 | Proyecto | De qué se trata |
 | --- | --- |
@@ -21,19 +34,29 @@ Lo que publico acá es la otra mitad del oficio: los proyectos donde el software
 
 ### Con qué trabajo
 
-**Lenguajes** · Python · TypeScript / JavaScript · PHP · Java · C / C++
+**Lenguajes** · Java · Python · C# · C++ / Visual C++ · PHP · TypeScript / JavaScript · SQL
 
-**IA aplicada** · Whisper · Parakeet-TDT · LLMs locales (Ollama) · fine-tuning · RAG · YOLO · RVC
+**IA & Datos** · TensorFlow · PyTorch · OpenCV · YOLO · Whisper · Parakeet-TDT · LLMs locales (Ollama) · RAG · fine-tuning · NLP · KNIME
 
-**Backend & Frontend** · FastAPI · Laravel · Node.js · Angular · Docker
+**Backend** · Spring Boot · FastAPI · Laravel · Node.js · microservicios · REST / SOAP · Docker
 
-**Embebidos & IoT** · ESP32 / ESP32-S3 · Arduino · FreeRTOS · Raspberry Pi · LVGL · Home Assistant · ESP RainMaker
+**Frontend & Móvil** · Angular · React · Flutter · Android (SDK Java)
+
+**Bases de datos** · Oracle · PostgreSQL · MySQL
+
+**Embebidos & IoT** · ESP32 / ESP32-S3 · Arduino · Raspberry Pi · FreeRTOS · LVGL · Home Assistant · ESP RainMaker
+
+---
+
+### Formación
+
+Ingeniero de Sistemas — Universidad de los Llanos · Scrum Master · Auditor Interno ISO/IEC 27001:2013
 
 ---
 
 ### About
 
-Software architect and AI engineer. I design local-first AI systems — real-time speech-to-text, on-premise LLMs, RAG and computer vision — tuned for constrained hardware and for domains where data cannot leave the building: healthtech, compliance, IoT. The repositories here are the other half of the craft: embedded projects where software leaves the screen and touches the physical world.
+Software architect and AI engineer with 20+ years building systems and the teams that build them. I work across architecture, technical leadership and applied AI — computer vision, NLP, real-time speech-to-text, on-premise LLMs, RAG and fine-tuning — with a bias for systems that run where the data lives, off the cloud. I created and led a Digital Lab end to end, and I teach university-level AI. The repositories here are the other half of the craft: embedded projects where software leaves the screen and touches the physical world.
 
 ---
 
